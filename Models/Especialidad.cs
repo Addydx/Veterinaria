@@ -1,0 +1,17 @@
+namespace Veterinaria.Models
+{
+    public class Especialidad
+    {
+        public int Id { get; set; }
+        public string Nombre { get; set; }
+        public string Descripcion { get; set; }
+
+        public Especialidad() { }
+
+        public Especialidad(string nombre, string descripcion)
+        {
+            Nombre = nombre;
+            Descripcion = descripcion;
+        }
+    }
+}
