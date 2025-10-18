@@ -37,3 +37,4 @@
 /home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/bin/Debug/net9.0/LiteDB.dll
 /home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/obj/Debug/net9.0/compressed/m9jh1jq2g8-7xfdhdvxep.gz
 /home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/obj/Debug/net9.0/compressed/nha0se14tq-ozb38vudrh.gz
+/home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/obj/Debug/net9.0/Veterinaria.sourcelink.json
