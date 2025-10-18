@@ -29,7 +29,7 @@ namespace Veterinaria.Services
                 Nombre = d.Nombre,
                 Telefono = d.Telefono,
                 Email = d.Email,
-                Mascotas = new List<Mascota>() // Simplificado por ahora
+                Mascotas = new List<Mascota>()
             });
         }
 
@@ -70,24 +70,43 @@ namespace Veterinaria.Services
             };
         }
 
-        // Mascotas (versión simplificada)
+        // Mascotas - CORREGIDO: Convertir según el tipo real
         public IEnumerable<Mascota> GetMascotas()
         {
-            return Mascotas.FindAll().Select(m => new Gato(m.Nombre, m.Edad, m.Peso, "", false)
-            {
-                Id = m.Id,
-                DuenoId = m.DuenoId
-            });
+            return Mascotas.FindAll().Select(ConvertToMascota);
         }
 
         public Mascota? GetMascota(int id)
         {
             var mascotaLite = Mascotas.FindById(id);
-            return mascotaLite != null ? new Gato(mascotaLite.Nombre, mascotaLite.Edad, mascotaLite.Peso, "", false)
+            return mascotaLite != null ? ConvertToMascota(mascotaLite) : null;
+        }
+
+        // Método para convertir MascotaLite a Mascota real
+        private Mascota ConvertToMascota(MascotaLite mascotaLite)
+        {
+            return mascotaLite.Tipo switch
             {
-                Id = mascotaLite.Id,
-                DuenoId = mascotaLite.DuenoId
-            } : null;
+                "Gato" => new Gato(mascotaLite.Nombre, mascotaLite.Edad, mascotaLite.Peso, 
+                                  mascotaLite.ColorPelaje ?? "", mascotaLite.EsIndoor ?? false)
+                {
+                    Id = mascotaLite.Id,
+                    DuenoId = mascotaLite.DuenoId
+                },
+                "Ave" => new Ave(mascotaLite.Nombre, mascotaLite.Edad, mascotaLite.Peso,
+                                mascotaLite.Especie ?? "", mascotaLite.PuedeHablar ?? false)
+                {
+                    Id = mascotaLite.Id,
+                    DuenoId = mascotaLite.DuenoId
+                },
+                "Reptil" => new Reptil(mascotaLite.Nombre, mascotaLite.Edad, mascotaLite.Peso,
+                                      mascotaLite.TipoReptil ?? "", mascotaLite.EsVenenoso ?? false)
+                {
+                    Id = mascotaLite.Id,
+                    DuenoId = mascotaLite.DuenoId
+                },
+                _ => throw new Exception($"Tipo de mascota no válido: {mascotaLite.Tipo}")
+            };
         }
 
         public Gato CreateGato(GatoCreateDTO gatoDto)
@@ -267,10 +286,26 @@ namespace Veterinaria.Services
                 vet2.Id = Veterinarios.Insert(vet2);
 
                 // Mascotas de ejemplo
-                var gato = new MascotaLite { Nombre = "Michi", Edad = 3, Peso = 4.5f, Tipo = "Gato", DuenoId = dueno1.Id, ColorPelaje = "Gris", EsIndoor = true };
+                var gato = new MascotaLite { 
+                    Nombre = "Michi", 
+                    Edad = 3, 
+                    Peso = 4.5f, 
+                    Tipo = "Gato", 
+                    DuenoId = dueno1.Id, 
+                    ColorPelaje = "Gris", 
+                    EsIndoor = true 
+                };
                 Mascotas.Insert(gato);
                 
-                var ave = new MascotaLite { Nombre = "Loro", Edad = 2, Peso = 0.8f, Tipo = "Ave", DuenoId = dueno2.Id, Especie = "Guacamayo", PuedeHablar = true };
+                var ave = new MascotaLite { 
+                    Nombre = "Loro", 
+                    Edad = 2, 
+                    Peso = 0.8f, 
+                    Tipo = "Ave", 
+                    DuenoId = dueno2.Id, 
+                    Especie = "Guacamayo", 
+                    PuedeHablar = true 
+                };
                 Mascotas.Insert(ave);
 
                 Console.WriteLine("✅ Datos de ejemplo cargados correctamente");

@@ -1,12 +1,16 @@
+using System.Text.Json.Serialization;
 using System.Collections.Generic;
 using System.Linq;
 
 namespace Veterinaria.Models
 {
+    [JsonDerivedType(typeof(Gato), typeDiscriminator: "gato")]
+    [JsonDerivedType(typeof(Ave), typeDiscriminator: "ave")]
+    [JsonDerivedType(typeof(Reptil), typeDiscriminator: "reptil")]
     public abstract class Mascota
     {
         public int Id { get; set; }
-        public string Nombre { get; set; }
+        public string Nombre { get; set; } = string.Empty;
         public int Edad { get; set; }
         public float Peso { get; set; }
         public HistorialClinico Historial { get; set; }
