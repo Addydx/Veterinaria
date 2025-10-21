@@ -38,3 +38,43 @@
 /home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/obj/Debug/net9.0/compressed/m9jh1jq2g8-7xfdhdvxep.gz
 /home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/obj/Debug/net9.0/compressed/nha0se14tq-ozb38vudrh.gz
 /home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/obj/Debug/net9.0/Veterinaria.sourcelink.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/appsettings.Development.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/appsettings.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Veterinaria.staticwebassets.runtime.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Veterinaria.staticwebassets.endpoints.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Veterinaria
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Veterinaria.deps.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Veterinaria.runtimeconfig.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Veterinaria.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Veterinaria.pdb
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/LiteDB.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Microsoft.OpenApi.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.csproj.AssemblyReference.cache
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.AssemblyInfoInputs.cache
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.AssemblyInfo.cs
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.csproj.CoreCompileInputs.cache
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.MvcApplicationPartsAssemblyInfo.cs
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.MvcApplicationPartsAssemblyInfo.cache
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.sourcelink.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/scopedcss/bundle/Veterinaria.styles.css
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/compressed/m9jh1jq2g8-7xfdhdvxep.gz
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/compressed/nha0se14tq-ozb38vudrh.gz
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/staticwebassets.build.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/staticwebassets.build.json.cache
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/staticwebassets.development.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterina.BF1F9E00.Up2Date
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/refint/Veterinaria.dll
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.pdb
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/Veterinaria.genruntimeconfig.cache
+/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/Debug/net9.0/ref/Veterinaria.dll
