@@ -1,18 +1,18 @@
 {
   "version": 2,
-  "dgSpecHash": "EJjBsFjXkU4=",
+  "dgSpecHash": "L+rCNXhDvAE=",
   "success": true,
-  "projectFilePath": "/home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/Veterinaria.csproj",
+  "projectFilePath": "/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/Veterinaria.csproj",
   "expectedPackageFiles": [
-    "/home/alex/.nuget/packages/litedb/5.0.21/litedb.5.0.21.nupkg.sha512",
-    "/home/alex/.nuget/packages/microsoft.aspnetcore.openapi/9.0.8/microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
-    "/home/alex/.nuget/packages/microsoft.extensions.apidescription.server/9.0.0/microsoft.extensions.apidescription.server.9.0.0.nupkg.sha512",
-    "/home/alex/.nuget/packages/microsoft.openapi/1.6.25/microsoft.openapi.1.6.25.nupkg.sha512",
-    "/home/alex/.nuget/packages/swashbuckle.aspnetcore/9.0.6/swashbuckle.aspnetcore.9.0.6.nupkg.sha512",
-    "/home/alex/.nuget/packages/swashbuckle.aspnetcore.swagger/9.0.6/swashbuckle.aspnetcore.swagger.9.0.6.nupkg.sha512",
-    "/home/alex/.nuget/packages/swashbuckle.aspnetcore.swaggergen/9.0.6/swashbuckle.aspnetcore.swaggergen.9.0.6.nupkg.sha512",
-    "/home/alex/.nuget/packages/swashbuckle.aspnetcore.swaggerui/9.0.6/swashbuckle.aspnetcore.swaggerui.9.0.6.nupkg.sha512",
-    "/home/alex/.nuget/packages/system.buffers/4.5.1/system.buffers.4.5.1.nupkg.sha512"
+    "/Users/alexmendez/.nuget/packages/litedb/5.0.21/litedb.5.0.21.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/microsoft.aspnetcore.openapi/9.0.8/microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/microsoft.extensions.apidescription.server/9.0.0/microsoft.extensions.apidescription.server.9.0.0.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/microsoft.openapi/1.6.25/microsoft.openapi.1.6.25.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/swashbuckle.aspnetcore/9.0.6/swashbuckle.aspnetcore.9.0.6.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/swashbuckle.aspnetcore.swagger/9.0.6/swashbuckle.aspnetcore.swagger.9.0.6.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/swashbuckle.aspnetcore.swaggergen/9.0.6/swashbuckle.aspnetcore.swaggergen.9.0.6.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/swashbuckle.aspnetcore.swaggerui/9.0.6/swashbuckle.aspnetcore.swaggerui.9.0.6.nupkg.sha512",
+    "/Users/alexmendez/.nuget/packages/system.buffers/4.5.1/system.buffers.4.5.1.nupkg.sha512"
   ],
   "logs": []
 }

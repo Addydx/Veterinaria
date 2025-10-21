@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/Veterinaria.csproj": {}
+    "/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/Veterinaria.csproj": {}
   },
   "projects": {
-    "/home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/Veterinaria.csproj": {
+    "/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/Veterinaria.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/Veterinaria.csproj",
+        "projectUniqueName": "/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/Veterinaria.csproj",
         "projectName": "Veterinaria",
-        "projectPath": "/home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/Veterinaria.csproj",
-        "packagesPath": "/home/alex/.nuget/packages/",
-        "outputPath": "/home/alex/Documentos/Universidad/6 Base de datos/proyectos/Veterninaria/Veterinaria/obj/",
+        "projectPath": "/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/Veterinaria.csproj",
+        "packagesPath": "/Users/alexmendez/.nuget/packages/",
+        "outputPath": "/Users/alexmendez/Alex Documents/Universidad/7mo Semestre/6-Bases de datos/proyectos/VetAlex/Veterinaria/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/alex/.nuget/NuGet/NuGet.Config"
+          "/Users/alexmendez/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -76,7 +76,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
